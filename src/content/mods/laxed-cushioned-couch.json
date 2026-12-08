@@ -1,0 +1,49 @@
+{
+  "name": "Laxed Cushioned Couch",
+  "slug": "laxed-cushioned-couch",
+  "media": {
+    "banner": "/projects/Mods/laxed-cushioned-couch/laxed-cushioned-couch-thumbnail-cf.webp",
+    "previews": [],
+    "screenshots": [
+      "/projects/Mods/laxed-cushioned-couch/laxed-cushioned-couch-showcase-1.webp",
+      "/projects/Mods/laxed-cushioned-couch/laxed-cushioned-couch-showcase-2.webp"
+    ]
+  },
+  "description": "A low lounge couch with rounded cushions, textured upholstery and a wraparound side panel. Its simple profile suits relaxed living rooms and lounge builds.",
+  "highlights": [],
+  "downloadOptions": {
+    "public": {
+      "url": "https://www.curseforge.com/inzoi/build-mode/laxed-cushioned-couch-3ff4e1c8",
+      "date": ""
+    },
+    "patreonUrl": ""
+  },
+  "fileManifest": [
+    {
+      "filename": "laxed-cushioned-couch-windows.zip",
+      "description": "One Laxed Cushioned Couch for inZOI Build/Buy."
+    }
+  ],
+  "collection": "",
+  "tags": [
+    "Seating",
+    "Couch",
+    "Living Room"
+  ],
+  "knownIssues": [],
+  "installation": [
+    "Open Build/Buy and search for \"Laxed\" or \"Cushioned\"."
+  ],
+  "fileTypes": [
+    "inZOI Mod File"
+  ],
+  "status": {
+    "compatibility": "compatible",
+    "gameVersion": "20260430.12232.W.MODKIT.EGS"
+  },
+  "dateAdded": "2026-12-08T19:27:43Z",
+  "legacy": {
+    "isArchiveItem": false,
+    "isNew": true
+  }
+}

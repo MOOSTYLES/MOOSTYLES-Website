@@ -1,0 +1,48 @@
+{
+  "name": "Home Office Pack",
+  "slug": "home-office-pack",
+  "media": {
+    "banner": "/projects/Mods/home-office-pack/home-office-pack-thumbnail-cf.webp",
+    "previews": [],
+    "screenshots": [
+      "/projects/Mods/home-office-pack/home-office-pack-showcase-1.webp"
+    ]
+  },
+  "description": "A compact work-from-home setup for inZOI bedrooms, apartments and study corners. The pack combines a desk setup with small decorative pieces. The updated release adds two decorations and recolorable items.",
+  "highlights": [],
+  "downloadOptions": {
+    "public": {
+      "url": "https://www.curseforge.com/inzoi/build-mode/home-office-pack-74ee7d48",
+      "date": ""
+    },
+    "patreonUrl": ""
+  },
+  "fileManifest": [
+    {
+      "filename": "home-office-pack-windows.zip",
+      "description": "Recolorable home office furniture and decorative pieces."
+    }
+  ],
+  "collection": "",
+  "tags": [
+    "Office",
+    "Desk",
+    "Decor"
+  ],
+  "knownIssues": [],
+  "installation": [
+    "Open Build/Buy and search for \"Office\", \"Home\", or \"Home Office Pack\"."
+  ],
+  "fileTypes": [
+    "inZOI Mod File"
+  ],
+  "status": {
+    "compatibility": "compatible",
+    "gameVersion": "20260914.15275.W.MODKIT.EGS"
+  },
+  "dateAdded": "2026-12-08T19:27:43Z",
+  "legacy": {
+    "isArchiveItem": false,
+    "isNew": true
+  }
+}

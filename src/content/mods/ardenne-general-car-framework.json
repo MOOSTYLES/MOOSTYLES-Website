@@ -1,0 +1,51 @@
+{
+  "name": "ARDENNE: General Car Framework",
+  "slug": "ardenne-general-car-framework",
+  "media": {
+    "banner": "/projects/Mods/ardenne-general-car-framework/ardenne-general-car-framework-thumbnail-cf.webp",
+    "previews": [],
+    "screenshots": []
+  },
+  "description": "A shared script framework for vehicle mods and base-game cars in inZOI. Its No Despawn module keeps parked vehicles from being removed by traffic cleanup, and its Debug Logger helps diagnose conflicting mods and vehicle data problems.",
+  "highlights": [
+    "No Despawn module for parked vehicles",
+    "Debug Logger for vehicle and mod issues"
+  ],
+  "downloadOptions": {
+    "public": {
+      "url": "https://www.curseforge.com/inzoi/script-mod/ardenne-general-car-framework-1c5202fb",
+      "date": ""
+    },
+    "patreonUrl": ""
+  },
+  "fileManifest": [
+    {
+      "filename": "ardenne-general-car-framework-windows.zip",
+      "description": "Shared ARDENNE framework with the No Despawn and Debug Logger modules."
+    }
+  ],
+  "collection": "ARDENNE",
+  "tags": [
+    "Framework",
+    "Script Mod"
+  ],
+  "knownIssues": [
+    "Boats are excluded from No Despawn by default.",
+    "The debug menu can take a few attempts to open on first use."
+  ],
+  "installation": [
+    "Install the framework from CurseForge. Press Ctrl+Shift+F9 to open or close the Debug Logger in game."
+  ],
+  "fileTypes": [
+    "inZOI Script Mod"
+  ],
+  "status": {
+    "compatibility": "compatible",
+    "gameVersion": "20261026.16562.W.MODKIT.EGS"
+  },
+  "dateAdded": "2026-12-08T19:27:43Z",
+  "legacy": {
+    "isArchiveItem": false,
+    "isNew": true
+  }
+}

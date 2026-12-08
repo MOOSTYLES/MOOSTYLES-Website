@@ -1,0 +1,50 @@
+{
+  "name": "Fashion Store Furniture Pack",
+  "slug": "fashion-store-furniture-pack",
+  "media": {
+    "banner": "/projects/Mods/fashion-store-furniture-pack/fashion-store-furniture-pack-thumbnail-cf.webp",
+    "previews": [],
+    "screenshots": [
+      "/projects/Mods/fashion-store-furniture-pack/fashion-store-furniture-pack-showcase-1.webp",
+      "/projects/Mods/fashion-store-furniture-pack/fashion-store-furniture-pack-showcase-2.webp",
+      "/projects/Mods/fashion-store-furniture-pack/fashion-store-furniture-pack-showcase-3.webp"
+    ]
+  },
+  "description": "Furniture for furnishing a fashion boutique in inZOI, from display surfaces for merchandise to seating for shoppers. Use the pieces in retail builds or as accents in other interiors. Created in collaboration with Bradakinz.",
+  "highlights": [],
+  "downloadOptions": {
+    "public": {
+      "url": "https://www.curseforge.com/inzoi/build-mode/fashion-store-furniture-pack-aad3e704",
+      "date": ""
+    },
+    "patreonUrl": ""
+  },
+  "fileManifest": [
+    {
+      "filename": "fashion-store-furniture-pack-windows.zip",
+      "description": "Retail furniture for product displays, seating and store interiors."
+    }
+  ],
+  "collection": "Fashion Store",
+  "tags": [
+    "Shop",
+    "Display",
+    "Seating"
+  ],
+  "knownIssues": [],
+  "installation": [
+    "Open Build/Buy and search for \"FS\" or \"Furniture\"."
+  ],
+  "fileTypes": [
+    "inZOI Mod File"
+  ],
+  "status": {
+    "compatibility": "compatible",
+    "gameVersion": "20260710.13772.W.MODKIT.EGS"
+  },
+  "dateAdded": "2026-12-08T19:27:43Z",
+  "legacy": {
+    "isArchiveItem": false,
+    "isNew": true
+  }
+}

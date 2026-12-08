@@ -2,8 +2,10 @@
   "name": "Halo Workers Office Pack",
   "slug": "halo-workers-office-pack",
   "media": {
-    "banner": "/projects/Mods/halo-workers-office-pack/halo-workers-office-pack.webp",
-    "previews": [],
+    "banner": "/projects/Mods/halo-workers-office-pack/halo-workers-office-pack-thumbnail-cf.webp",
+    "previews": [
+      "/projects/Mods/halo-workers-office-pack/halo-workers-office-pack.webp"
+    ],
     "screenshots": [
       "/projects/Mods/halo-workers-office-pack/halo-workers-office-pack-grey-leather-chair.webp",
       "/projects/Mods/halo-workers-office-pack/halo-workers-office-pack-white-leather-chair.webp"
@@ -16,7 +18,7 @@
       "url": "https://www.curseforge.com/inzoi/build-mode/halo-workers-office-pack-12dd8d78",
       "date": ""
     },
-    "patreonUrl": ""
+    "patreonUrl": "https://www.patreon.com/MOOSTYLES/posts/halo-workers-177655097?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link"
   },
   "fileManifest": [
     {

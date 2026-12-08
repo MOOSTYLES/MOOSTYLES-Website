@@ -1,0 +1,48 @@
+{
+  "name": "Velax Wide Tray Nightstand",
+  "slug": "velax-wide-tray-nightstand",
+  "media": {
+    "banner": "/projects/Mods/velax-wide-tray-nightstand/velax-wide-tray-nightstand.webp",
+    "previews": [],
+    "screenshots": [
+      "/projects/Mods/velax-wide-tray-nightstand/velax-wide-tray-nightstand-in-room.webp"
+    ]
+  },
+  "description": "A wide nightstand with a raised tray top and an asymmetric front that pairs a cupboard with two drawers. Rounded knobs echo the soft corners.",
+  "highlights": [],
+  "downloadOptions": {
+    "public": {
+      "url": "https://www.curseforge.com/inzoi/build-mode/velax-wide-tray-nightstand-c24e3b27",
+      "date": ""
+    },
+    "patreonUrl": ""
+  },
+  "fileManifest": [
+    {
+      "filename": "Velax Wide Tray Nightstand",
+      "description": "One Velax Wide Tray Nightstand for inZOI Build/Buy."
+    }
+  ],
+  "collection": "Velax",
+  "tags": [
+    "Side Table",
+    "Bedroom",
+    "Living Room"
+  ],
+  "knownIssues": [],
+  "installation": [
+    "After installing the mod, open Build/Buy in inZOI and search for \"Velax\"."
+  ],
+  "fileTypes": [
+    "inZOI Mod File"
+  ],
+  "status": {
+    "compatibility": "compatible",
+    "gameVersion": "20261126.17532.W.MODKIT.EGS"
+  },
+  "dateAdded": "2026-12-08T18:59:53Z",
+  "legacy": {
+    "isArchiveItem": false,
+    "isNew": true
+  }
+}

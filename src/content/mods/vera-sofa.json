@@ -1,0 +1,49 @@
+{
+  "name": "Vera Sofa",
+  "slug": "vera-sofa",
+  "media": {
+    "banner": "/projects/Mods/vera-sofa/vera-sofa.webp",
+    "previews": [],
+    "screenshots": [
+      "/projects/Mods/vera-sofa/vera-sofa-sofa-wide-view.webp",
+      "/projects/Mods/vera-sofa/vera-sofa-living-room.webp"
+    ]
+  },
+  "description": "A long upholstered sofa with broad armrests and angled seating. The generous silhouette suits open living rooms, apartment lounges and larger seating arrangements.",
+  "highlights": [],
+  "downloadOptions": {
+    "public": {
+      "url": "https://www.curseforge.com/inzoi/build-mode/vera-sofa-c02a8d71",
+      "date": ""
+    },
+    "patreonUrl": ""
+  },
+  "fileManifest": [
+    {
+      "filename": "Vera Sofa",
+      "description": "One upholstered Vera Sofa."
+    }
+  ],
+  "collection": "Vera",
+  "tags": [
+    "Couch",
+    "Seating",
+    "Living Room"
+  ],
+  "knownIssues": [],
+  "installation": [
+    "After installing the mod, open Build/Buy in inZOI and search for \"Vera\", \"Sofa\"."
+  ],
+  "fileTypes": [
+    "inZOI Mod File"
+  ],
+  "status": {
+    "compatibility": "compatible",
+    "gameVersion": "20261026.16562.W.MODKIT.EGS"
+  },
+  "dateAdded": "2026-12-08T18:59:53Z",
+  "legacy": {
+    "isArchiveItem": false,
+    "isNew": true
+  }
+}

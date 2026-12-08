@@ -1,0 +1,48 @@
+{
+  "name": "Velax Drum Side Table",
+  "slug": "velax-drum-side-table",
+  "media": {
+    "banner": "/projects/Mods/velax-drum-side-table/velax-drum-side-table.webp",
+    "previews": [],
+    "screenshots": [
+      "/projects/Mods/velax-drum-side-table/velax-drum-side-table-in-room.webp"
+    ]
+  },
+  "description": "A cylindrical side table with a smooth round top, stitched drawer fronts and strap handles. Its compact shape works well beside a bed or in a reading corner.",
+  "highlights": [],
+  "downloadOptions": {
+    "public": {
+      "url": "https://www.curseforge.com/inzoi/build-mode/velax-drum-side-table-a773d216",
+      "date": ""
+    },
+    "patreonUrl": ""
+  },
+  "fileManifest": [
+    {
+      "filename": "Velax Drum Side Table",
+      "description": "One Velax Drum Side Table for inZOI Build/Buy."
+    }
+  ],
+  "collection": "Velax",
+  "tags": [
+    "Side Table",
+    "Bedroom",
+    "Living Room"
+  ],
+  "knownIssues": [],
+  "installation": [
+    "After installing the mod, open Build/Buy in inZOI and search for \"Velax\"."
+  ],
+  "fileTypes": [
+    "inZOI Mod File"
+  ],
+  "status": {
+    "compatibility": "compatible",
+    "gameVersion": "20261126.17532.W.MODKIT.EGS"
+  },
+  "dateAdded": "2026-12-08T18:59:53Z",
+  "legacy": {
+    "isArchiveItem": false,
+    "isNew": true
+  }
+}

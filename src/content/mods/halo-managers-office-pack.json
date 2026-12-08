@@ -1,0 +1,50 @@
+{
+  "name": "Halo Managers Office Pack",
+  "slug": "halo-managers-office-pack",
+  "media": {
+    "banner": "/projects/Mods/halo-managers-office-pack/halo-managers-office-pack.webp",
+    "previews": [],
+    "screenshots": [
+      "/projects/Mods/halo-managers-office-pack/halo-managers-office-pack-metal-desk.webp",
+      "/projects/Mods/halo-managers-office-pack/halo-managers-office-pack-grey-leather-chair.webp",
+      "/projects/Mods/halo-managers-office-pack/halo-managers-office-pack-white-leather-chair.webp"
+    ]
+  },
+  "description": "Furnish a manager's office with modern desks and matching office chairs. The pack is designed for private offices and professional workspaces.",
+  "highlights": [],
+  "downloadOptions": {
+    "public": {
+      "url": "https://www.curseforge.com/inzoi/build-mode/halo-managers-office-pack-574e2bbe",
+      "date": ""
+    },
+    "patreonUrl": ""
+  },
+  "fileManifest": [
+    {
+      "filename": "Halo Managers Office Pack",
+      "description": "Halo Managers desks and matching office chairs."
+    }
+  ],
+  "collection": "Halo",
+  "tags": [
+    "Office",
+    "Desk",
+    "Chair"
+  ],
+  "knownIssues": [],
+  "installation": [
+    "After installing the mod, open Build/Buy in inZOI and search for \"Halo\"."
+  ],
+  "fileTypes": [
+    "inZOI Mod File"
+  ],
+  "status": {
+    "compatibility": "compatible",
+    "gameVersion": "20261026.16562.W.MODKIT.EGS"
+  },
+  "dateAdded": "2026-12-08T18:59:53Z",
+  "legacy": {
+    "isArchiveItem": false,
+    "isNew": true
+  }
+}

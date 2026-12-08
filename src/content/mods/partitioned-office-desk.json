@@ -1,0 +1,48 @@
+{
+  "name": "Partitioned Office Desk",
+  "slug": "partitioned-office-desk",
+  "media": {
+    "banner": "/projects/Mods/partitioned-office-desk/partitioned-office-desk.webp",
+    "previews": [],
+    "screenshots": [
+      "/projects/Mods/partitioned-office-desk/partitioned-office-desk-desk-overhead.webp",
+      "/projects/Mods/partitioned-office-desk/partitioned-office-desk-office.webp"
+    ]
+  },
+  "description": "A clean-lined office desk with a spacious top and raised divider. It works for a home office, study or grouped workstations.",
+  "highlights": [],
+  "downloadOptions": {
+    "public": {
+      "url": "https://www.curseforge.com/inzoi/build-mode/partitioned-office-desk-64f0f360",
+      "date": ""
+    },
+    "patreonUrl": ""
+  },
+  "fileManifest": [
+    {
+      "filename": "Partitioned Office Desk",
+      "description": "One Partitioned Office Desk."
+    }
+  ],
+  "collection": "",
+  "tags": [
+    "Desk",
+    "Office"
+  ],
+  "knownIssues": [],
+  "installation": [
+    "After installing the mod, open Build/Buy in inZOI and search for \"Partitioned\"."
+  ],
+  "fileTypes": [
+    "inZOI Mod File"
+  ],
+  "status": {
+    "compatibility": "compatible",
+    "gameVersion": "20261026.16562.W.MODKIT.EGS"
+  },
+  "dateAdded": "2026-12-08T18:59:53Z",
+  "legacy": {
+    "isArchiveItem": false,
+    "isNew": true
+  }
+}

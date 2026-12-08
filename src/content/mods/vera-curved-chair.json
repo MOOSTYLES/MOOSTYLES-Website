@@ -1,0 +1,49 @@
+{
+  "name": "Vera Curved Chair",
+  "slug": "vera-curved-chair",
+  "media": {
+    "banner": "/projects/Mods/vera-curved-chair/vera-curved-chair.webp",
+    "previews": [],
+    "screenshots": [
+      "/projects/Mods/vera-curved-chair/vera-curved-chair-chair-by-window.webp",
+      "/projects/Mods/vera-curved-chair/vera-curved-chair-living-room.webp"
+    ]
+  },
+  "description": "An upholstered lounge chair with a wraparound back, rounded arms and a deep seat. Its low profile suits reading corners and modern living rooms.",
+  "highlights": [],
+  "downloadOptions": {
+    "public": {
+      "url": "https://www.curseforge.com/inzoi/build-mode/vera-curved-chair-d36c7b6f",
+      "date": ""
+    },
+    "patreonUrl": ""
+  },
+  "fileManifest": [
+    {
+      "filename": "Vera Curved Chair",
+      "description": "One upholstered Vera Curved Chair."
+    }
+  ],
+  "collection": "Vera",
+  "tags": [
+    "Chair",
+    "Seating",
+    "Living Room"
+  ],
+  "knownIssues": [],
+  "installation": [
+    "After installing the mod, open Build/Buy in inZOI and search for \"Vera\", \"Curved\"."
+  ],
+  "fileTypes": [
+    "inZOI Mod File"
+  ],
+  "status": {
+    "compatibility": "compatible",
+    "gameVersion": "20261026.16562.W.MODKIT.EGS"
+  },
+  "dateAdded": "2026-12-08T18:59:53Z",
+  "legacy": {
+    "isArchiveItem": false,
+    "isNew": true
+  }
+}

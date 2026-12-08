@@ -1,0 +1,47 @@
+{
+  "name": "Metal File Cabinet",
+  "slug": "metal-file-cabinet",
+  "media": {
+    "banner": "/projects/Mods/metal-file-cabinet/metal-file-cabinet.webp",
+    "previews": [],
+    "screenshots": [
+      "/projects/Mods/metal-file-cabinet/metal-file-cabinet-office.webp"
+    ]
+  },
+  "description": "A compact three-drawer metal cabinet with a small lock and caster wheels. Use it beside a desk to give an office or study extra storage.",
+  "highlights": [],
+  "downloadOptions": {
+    "public": {
+      "url": "https://www.curseforge.com/inzoi/build-mode/metal-file-cabinet-0dff58bb",
+      "date": ""
+    },
+    "patreonUrl": ""
+  },
+  "fileManifest": [
+    {
+      "filename": "Metal File Cabinet",
+      "description": "One Metal File Cabinet."
+    }
+  ],
+  "collection": "",
+  "tags": [
+    "Office",
+    "Storage"
+  ],
+  "knownIssues": [],
+  "installation": [
+    "After installing the mod, open Build/Buy in inZOI and search for \"File Cabinet\"."
+  ],
+  "fileTypes": [
+    "inZOI Mod File"
+  ],
+  "status": {
+    "compatibility": "compatible",
+    "gameVersion": "20261026.16562.W.MODKIT.EGS"
+  },
+  "dateAdded": "2026-12-08T18:59:53Z",
+  "legacy": {
+    "isArchiveItem": false,
+    "isNew": true
+  }
+}

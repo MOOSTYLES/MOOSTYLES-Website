@@ -1,0 +1,48 @@
+{
+  "name": "Velax Fluted Glass Nightstand",
+  "slug": "velax-fluted-glass-nightstand",
+  "media": {
+    "banner": "/projects/Mods/velax-fluted-glass-nightstand/velax-fluted-glass-nightstand.webp",
+    "previews": [],
+    "screenshots": [
+      "/projects/Mods/velax-fluted-glass-nightstand/velax-fluted-glass-nightstand-in-room.webp"
+    ]
+  },
+  "description": "A light bedside cabinet with two fluted glass drawer fronts, slim handles and a raised tray edge. Slender legs keep the silhouette open.",
+  "highlights": [],
+  "downloadOptions": {
+    "public": {
+      "url": "https://www.curseforge.com/inzoi/build-mode/velax-fluted-glass-nightstand-296df2f3",
+      "date": ""
+    },
+    "patreonUrl": ""
+  },
+  "fileManifest": [
+    {
+      "filename": "Velax Fluted Glass Nightstand",
+      "description": "One Velax Fluted Glass Nightstand for inZOI Build/Buy."
+    }
+  ],
+  "collection": "Velax",
+  "tags": [
+    "Side Table",
+    "Bedroom",
+    "Living Room"
+  ],
+  "knownIssues": [],
+  "installation": [
+    "After installing the mod, open Build/Buy in inZOI and search for \"Velax\"."
+  ],
+  "fileTypes": [
+    "inZOI Mod File"
+  ],
+  "status": {
+    "compatibility": "compatible",
+    "gameVersion": "20261126.17532.W.MODKIT.EGS"
+  },
+  "dateAdded": "2026-12-08T18:59:53Z",
+  "legacy": {
+    "isArchiveItem": false,
+    "isNew": true
+  }
+}

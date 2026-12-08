@@ -1,0 +1,49 @@
+{
+  "name": "Halo Workers Office Pack",
+  "slug": "halo-workers-office-pack",
+  "media": {
+    "banner": "/projects/Mods/halo-workers-office-pack/halo-workers-office-pack.webp",
+    "previews": [],
+    "screenshots": [
+      "/projects/Mods/halo-workers-office-pack/halo-workers-office-pack-grey-leather-chair.webp",
+      "/projects/Mods/halo-workers-office-pack/halo-workers-office-pack-white-leather-chair.webp"
+    ]
+  },
+  "description": "A set of compact desks and matching chairs for shared workplaces. Use it to furnish individual workstations or arrange several desks across an office floor.",
+  "highlights": [],
+  "downloadOptions": {
+    "public": {
+      "url": "https://www.curseforge.com/inzoi/build-mode/halo-workers-office-pack-12dd8d78",
+      "date": ""
+    },
+    "patreonUrl": ""
+  },
+  "fileManifest": [
+    {
+      "filename": "Halo Workers Office Pack",
+      "description": "Halo Workers desks and matching office chairs."
+    }
+  ],
+  "collection": "Halo",
+  "tags": [
+    "Office",
+    "Desk",
+    "Chair"
+  ],
+  "knownIssues": [],
+  "installation": [
+    "After installing the mod, open Build/Buy in inZOI and search for \"Halo\"."
+  ],
+  "fileTypes": [
+    "inZOI Mod File"
+  ],
+  "status": {
+    "compatibility": "compatible",
+    "gameVersion": "20261026.16562.W.MODKIT.EGS"
+  },
+  "dateAdded": "2026-12-08T18:59:53Z",
+  "legacy": {
+    "isArchiveItem": false,
+    "isNew": true
+  }
+}

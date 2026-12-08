@@ -1,0 +1,48 @@
+{
+  "name": "Metal Cushioned Chair",
+  "slug": "metal-cushioned-chair",
+  "media": {
+    "banner": "/projects/Mods/metal-cushioned-chair/metal-cushioned-chair.webp",
+    "previews": [],
+    "screenshots": [
+      "/projects/Mods/metal-cushioned-chair/metal-cushioned-chair-office.webp"
+    ]
+  },
+  "description": "A modern office chair with a curved back, cushioned seat and angled metal legs. It fits a desk, study corner or compact workspace.",
+  "highlights": [],
+  "downloadOptions": {
+    "public": {
+      "url": "https://www.curseforge.com/inzoi/build-mode/metal-cushioned-chair-9562bbf7",
+      "date": ""
+    },
+    "patreonUrl": ""
+  },
+  "fileManifest": [
+    {
+      "filename": "Metal Cushioned Chair",
+      "description": "One Metal Cushioned Chair."
+    }
+  ],
+  "collection": "",
+  "tags": [
+    "Chair",
+    "Seating",
+    "Office"
+  ],
+  "knownIssues": [],
+  "installation": [
+    "After installing the mod, open Build/Buy in inZOI and search for \"Cushioned Chair\"."
+  ],
+  "fileTypes": [
+    "inZOI Mod File"
+  ],
+  "status": {
+    "compatibility": "compatible",
+    "gameVersion": "20261026.16562.W.MODKIT.EGS"
+  },
+  "dateAdded": "2026-12-08T18:59:53Z",
+  "legacy": {
+    "isArchiveItem": false,
+    "isNew": true
+  }
+}

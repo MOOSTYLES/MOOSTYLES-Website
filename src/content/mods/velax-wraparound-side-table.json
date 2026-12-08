@@ -1,0 +1,48 @@
+{
+  "name": "Velax Wraparound Side Table",
+  "slug": "velax-wraparound-side-table",
+  "media": {
+    "banner": "/projects/Mods/velax-wraparound-side-table/velax-wraparound-side-table.webp",
+    "previews": [],
+    "screenshots": [
+      "/projects/Mods/velax-wraparound-side-table/velax-wraparound-side-table-in-room.webp"
+    ]
+  },
+  "description": "A pale wood side table with a curved outer frame that wraps around two rounded drawers. The compact design fits a bedside, reading corner or living room.",
+  "highlights": [],
+  "downloadOptions": {
+    "public": {
+      "url": "https://www.curseforge.com/inzoi/build-mode/velax-wraparound-side-table-e85cc4f4",
+      "date": ""
+    },
+    "patreonUrl": ""
+  },
+  "fileManifest": [
+    {
+      "filename": "Velax Wraparound Side Table",
+      "description": "One Velax Wraparound Side Table for inZOI Build/Buy."
+    }
+  ],
+  "collection": "Velax",
+  "tags": [
+    "Side Table",
+    "Bedroom",
+    "Living Room"
+  ],
+  "knownIssues": [],
+  "installation": [
+    "After installing the mod, open Build/Buy in inZOI and search for \"Velax\"."
+  ],
+  "fileTypes": [
+    "inZOI Mod File"
+  ],
+  "status": {
+    "compatibility": "compatible",
+    "gameVersion": "20261126.17532.W.MODKIT.EGS"
+  },
+  "dateAdded": "2026-12-08T18:59:53Z",
+  "legacy": {
+    "isArchiveItem": false,
+    "isNew": true
+  }
+}

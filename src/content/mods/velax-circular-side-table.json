@@ -1,0 +1,48 @@
+{
+  "name": "Velax Circular Side Table",
+  "slug": "velax-circular-side-table",
+  "media": {
+    "banner": "/projects/Mods/velax-circular-side-table/velax-circular-side-table.webp",
+    "previews": [],
+    "screenshots": [
+      "/projects/Mods/velax-circular-side-table/velax-circular-side-table-in-room.webp"
+    ]
+  },
+  "description": "A compact side table with a round tray top and a curved frame around an open lower shelf. The airy shape fits neatly beside a sofa or bed.",
+  "highlights": [],
+  "downloadOptions": {
+    "public": {
+      "url": "https://www.curseforge.com/inzoi/build-mode/velax-circular-shelf-side-table-ae31eb28",
+      "date": ""
+    },
+    "patreonUrl": ""
+  },
+  "fileManifest": [
+    {
+      "filename": "Velax Circular Side Table",
+      "description": "One Velax Circular Side Table for inZOI Build/Buy."
+    }
+  ],
+  "collection": "Velax",
+  "tags": [
+    "Side Table",
+    "Bedroom",
+    "Living Room"
+  ],
+  "knownIssues": [],
+  "installation": [
+    "After installing the mod, open Build/Buy in inZOI and search for \"Velax\"."
+  ],
+  "fileTypes": [
+    "inZOI Mod File"
+  ],
+  "status": {
+    "compatibility": "compatible",
+    "gameVersion": "20261126.17532.W.MODKIT.EGS"
+  },
+  "dateAdded": "2026-12-08T18:59:53Z",
+  "legacy": {
+    "isArchiveItem": false,
+    "isNew": true
+  }
+}

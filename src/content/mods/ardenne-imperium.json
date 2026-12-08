@@ -1,0 +1,50 @@
+{
+  "name": "ARDENNE Imperium: Luxury SUV",
+  "slug": "ardenne-imperium",
+  "media": {
+    "banner": "/projects/Mods/ardenne-imperium/ardenne-imperium-thumbnail-cf.webp",
+    "previews": [],
+    "screenshots": [
+      "/projects/Mods/ardenne-imperium/ardenne-imperium-showcase-1.webp"
+    ]
+  },
+  "description": "A drivable ARDENNE luxury SUV with a tall front grille, squared proportions and a detailed interior. Choose from eight color variants in inZOI.",
+  "highlights": [
+    "Fully drivable SUV",
+    "Eight color variants"
+  ],
+  "downloadOptions": {
+    "public": {
+      "url": "https://www.curseforge.com/inzoi/mod/ardenne-imperium-72746df3",
+      "date": ""
+    },
+    "patreonUrl": ""
+  },
+  "fileManifest": [
+    {
+      "filename": "ardenne-imperium-luxury-suv-windows.zip",
+      "description": "Functional ARDENNE Imperium SUV with eight color variants."
+    }
+  ],
+  "collection": "ARDENNE",
+  "tags": [
+    "Automobiles",
+    "SUV"
+  ],
+  "knownIssues": [],
+  "installation": [
+    "Install the mod and look for ARDENNE Imperium in the in-game Car app."
+  ],
+  "fileTypes": [
+    "inZOI Vehicle Mod"
+  ],
+  "status": {
+    "compatibility": "compatible",
+    "gameVersion": "20261011.16078.W.MODKIT.EGS"
+  },
+  "dateAdded": "2026-12-08T19:27:43Z",
+  "legacy": {
+    "isArchiveItem": false,
+    "isNew": true
+  }
+}

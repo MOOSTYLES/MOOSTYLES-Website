@@ -1,0 +1,49 @@
+{
+  "name": "ARDENNE Velaris: Helicopter",
+  "slug": "ardenne-velaris",
+  "media": {
+    "banner": "/projects/Mods/ardenne-velaris/ardenne-velaris-thumbnail-cf.webp",
+    "previews": [],
+    "screenshots": [
+      "/projects/Mods/ardenne-velaris/ardenne-velaris-showcase-1.webp",
+      "/projects/Mods/ardenne-velaris/ardenne-velaris-showcase-2.webp"
+    ]
+  },
+  "description": "A flyable ARDENNE helicopter with a sculpted body, a panoramic cockpit and a detailed cabin. Find it in the in-game Car app.",
+  "highlights": [],
+  "downloadOptions": {
+    "public": {
+      "url": "https://www.curseforge.com/inzoi/mod/ardenne-velaris-0d0766eb",
+      "date": ""
+    },
+    "patreonUrl": ""
+  },
+  "fileManifest": [
+    {
+      "filename": "ardenne-velaris-helicopter-windows.zip",
+      "description": "Functional ARDENNE Velaris helicopter."
+    }
+  ],
+  "collection": "ARDENNE",
+  "tags": [
+    "Private Aviation",
+    "Helicopter"
+  ],
+  "knownIssues": [],
+  "installation": [
+    "Install the mod and look for ARDENNE Velaris in the in-game Car app.",
+    "See the CurseForge listing for the helicopter controls."
+  ],
+  "fileTypes": [
+    "inZOI Vehicle Mod"
+  ],
+  "status": {
+    "compatibility": "compatible",
+    "gameVersion": "20261026.16562.W.MODKIT.EGS"
+  },
+  "dateAdded": "2026-12-08T19:27:43Z",
+  "legacy": {
+    "isArchiveItem": false,
+    "isNew": true
+  }
+}

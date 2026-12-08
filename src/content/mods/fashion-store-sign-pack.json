@@ -1,0 +1,51 @@
+{
+  "name": "Fashion Store Sign Pack",
+  "slug": "fashion-store-sign-pack",
+  "media": {
+    "banner": "/projects/Mods/fashion-store-sign-pack/fashion-store-sign-pack-thumbnail-cf.webp",
+    "previews": [],
+    "screenshots": [
+      "/projects/Mods/fashion-store-sign-pack/fashion-store-sign-pack-showcase-1.webp",
+      "/projects/Mods/fashion-store-sign-pack/fashion-store-sign-pack-showcase-2.webp",
+      "/projects/Mods/fashion-store-sign-pack/fashion-store-sign-pack-showcase-3.webp",
+      "/projects/Mods/fashion-store-sign-pack/fashion-store-sign-pack-showcase-4.webp"
+    ]
+  },
+  "description": "Signage for labeling and decorating fashion stores in inZOI. Use promotional signs in storefronts and directional labels around departments and fitting rooms. Created in collaboration with Bradakinz.",
+  "highlights": [],
+  "downloadOptions": {
+    "public": {
+      "url": "https://www.curseforge.com/inzoi/build-mode/fashion-store-sign-pack-0f5194b6",
+      "date": ""
+    },
+    "patreonUrl": ""
+  },
+  "fileManifest": [
+    {
+      "filename": "fashion-store-sign-pack-windows.zip",
+      "description": "Fashion retail signage for promotions and store labeling."
+    }
+  ],
+  "collection": "Fashion Store",
+  "tags": [
+    "Shop",
+    "Branding",
+    "Decor"
+  ],
+  "knownIssues": [],
+  "installation": [
+    "Open Build/Buy and search for \"FS\" or \"Sign\"."
+  ],
+  "fileTypes": [
+    "inZOI Mod File"
+  ],
+  "status": {
+    "compatibility": "compatible",
+    "gameVersion": "20260710.13772.W.MODKIT.EGS"
+  },
+  "dateAdded": "2026-12-08T19:27:43Z",
+  "legacy": {
+    "isArchiveItem": false,
+    "isNew": true
+  }
+}

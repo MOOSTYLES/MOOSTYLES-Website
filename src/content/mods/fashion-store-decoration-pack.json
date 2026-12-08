@@ -1,0 +1,48 @@
+{
+  "name": "Fashion Store Decoration Pack",
+  "slug": "fashion-store-decoration-pack",
+  "media": {
+    "banner": "/projects/Mods/fashion-store-decoration-pack/fashion-store-decoration-pack-thumbnail-cf.webp",
+    "previews": [],
+    "screenshots": [
+      "/projects/Mods/fashion-store-decoration-pack/fashion-store-decoration-pack-showcase-1.webp",
+      "/projects/Mods/fashion-store-decoration-pack/fashion-store-decoration-pack-showcase-2.webp"
+    ]
+  },
+  "description": "Decorative pieces for dressing a modern fashion store in inZOI. Use the accents to style display walls, shop windows and retail interiors. Created in collaboration with Bradakinz.",
+  "highlights": [],
+  "downloadOptions": {
+    "public": {
+      "url": "https://www.curseforge.com/inzoi/build-mode/fashion-store-decoration-pack-8783ef48",
+      "date": ""
+    },
+    "patreonUrl": ""
+  },
+  "fileManifest": [
+    {
+      "filename": "fashion-store-decoration-pack-windows.zip",
+      "description": "Fashion retail decorations and display accents."
+    }
+  ],
+  "collection": "Fashion Store",
+  "tags": [
+    "Decor",
+    "Shop"
+  ],
+  "knownIssues": [],
+  "installation": [
+    "Open Build/Buy and search for \"FS\" or \"Decoration\"."
+  ],
+  "fileTypes": [
+    "inZOI Mod File"
+  ],
+  "status": {
+    "compatibility": "compatible",
+    "gameVersion": "20260728.14120.W.MODKIT.EGS"
+  },
+  "dateAdded": "2026-12-08T19:27:43Z",
+  "legacy": {
+    "isArchiveItem": false,
+    "isNew": true
+  }
+}

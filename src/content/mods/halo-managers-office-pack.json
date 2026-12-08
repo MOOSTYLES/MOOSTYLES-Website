@@ -2,8 +2,10 @@
   "name": "Halo Managers Office Pack",
   "slug": "halo-managers-office-pack",
   "media": {
-    "banner": "/projects/Mods/halo-managers-office-pack/halo-managers-office-pack.webp",
-    "previews": [],
+    "banner": "/projects/Mods/halo-managers-office-pack/halo-managers-office-pack-thumbnail-cf.webp",
+    "previews": [
+      "/projects/Mods/halo-managers-office-pack/halo-managers-office-pack.webp"
+    ],
     "screenshots": [
       "/projects/Mods/halo-managers-office-pack/halo-managers-office-pack-metal-desk.webp",
       "/projects/Mods/halo-managers-office-pack/halo-managers-office-pack-grey-leather-chair.webp",
@@ -17,7 +19,7 @@
       "url": "https://www.curseforge.com/inzoi/build-mode/halo-managers-office-pack-574e2bbe",
       "date": ""
     },
-    "patreonUrl": ""
+    "patreonUrl": "https://www.patreon.com/MOOSTYLES/posts/halo-managers-177654630?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link"
   },
   "fileManifest": [
     {

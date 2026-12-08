@@ -1,0 +1,54 @@
+{
+  "name": "Hasaun Side Table V3",
+  "slug": "hasaun-side-table-v3",
+  "media": {
+    "banner": "/projects/Mods/hasaun-side-table-v3/hasaun-side-table-v3.webp",
+    "previews": [],
+    "screenshots": [
+      "/projects/Mods/hasaun-side-table-v3/hasaun-side-table-v3-stacked-bedside.webp",
+      "/projects/Mods/hasaun-side-table-v3/hasaun-side-table-v3-side-by-side.webp"
+    ]
+  },
+  "description": "The third side table in the Hasaun collection comes in three recolorable variants. Rounded edges, open shelving, and contrasting panels give the set a simple shape that fits beside a bed or sofa. Use a single table for a lamp and a few small accessories, or pair the variants for a staggered arrangement.",
+  "highlights": [
+    "Three recolorable side table variants",
+    "Rounded edges and open shelving",
+    "Sized for bedrooms and living rooms"
+  ],
+  "downloadOptions": {
+    "public": {
+      "url": "https://www.curseforge.com/inzoi/build-mode/hasaun-side-table-v3-0cb9878a",
+      "date": ""
+    },
+    "patreonUrl": "https://www.patreon.com/MOOSTYLES/posts/hasaun-side-v3-177652566"
+  },
+  "fileManifest": [
+    {
+      "filename": "hasaun-side-table-v3-windows.zip",
+      "description": "Includes all three Hasaun Side Table V3 variants for inZOI Build/Buy."
+    }
+  ],
+  "collection": "Hasaun",
+  "tags": [
+    "Side Table",
+    "Bedroom",
+    "Living Room",
+    "Hasaun Collection"
+  ],
+  "knownIssues": [],
+  "installation": [
+    "After installing the mod, open Build/Buy in inZOI and search for \"Hasaun\" or \"Side Table\" to find the variants."
+  ],
+  "fileTypes": [
+    "inZOI Mod File"
+  ],
+  "status": {
+    "compatibility": "compatible",
+    "gameVersion": "20261026.16562.W.MODKIT.EGS"
+  },
+  "legacy": {
+    "isArchiveItem": false,
+    "isNew": true
+  },
+  "dateAdded": "2026-12-08T18:38:34Z"
+}
